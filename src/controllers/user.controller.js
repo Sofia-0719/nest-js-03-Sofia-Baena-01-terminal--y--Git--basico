@@ -1,8 +1,1 @@
-// Cambio en rama principal
-// modificación en rama principal (main/master)
-// modificación en rama principal (main/master)
-// Cambio en rama principal (main/master)
-// modificación en rama principal (main/master)
-// modificacion distinta en rama
-// Cambio en rama secundaria
-// modificacion distinta en rama
+// Versión inicial del controlador
