@@ -1,1 +1,1 @@
-// Modificación hecha en rama-secundaria
+// Cambio distinto en conflicto-rama
